@@ -48,7 +48,7 @@
 
 ## ⭐ Representative Projects
 
-> 자세한 내용은 아래 각 섹션(#0 ~ #11)에서 확인 가능합니다.
+> 자세한 내용은 아래 각 섹션(#0 ~ #13)에서 확인 가능합니다.
 
 ### 0. [라이클 프로젝트 (Unity_C#)](#0-라이클-프로젝트unity_c) – 의료 재활 자전거 기구용 Unity 앱
 
@@ -70,7 +70,43 @@
 
 ---
 
-### 1. [전선지휘 (Unity_C#)](#1-전선지휘unity_c) – 로그라이크 디펜스
+### 1. [명계는 공사 중! (Unity_C#)](#1-명계는-공사-중unity_c) – 모바일 2D 방치형 액션 RPG
+
+- **역할**: 1인 개발
+- **개발 환경**: Unity 6000.4.5f1 / C# / Android
+- **개발 방식**: Codex를 활용한 AI 협업 개발
+- **핵심 기능**
+  - 수동 이동 및 위험 구역 우선 락온 기반 자동전투
+  - 참격형·공전형·마법형 권능 시스템
+  - 권능 소환·장착·합성
+  - 일반 강화 및 윤회 기반 영구 성장
+  - JSON 기반 자동 저장 및 백업 복원
+
+- **고민한 점 & 배운 점**
+  - 기존 방치형 게임의 성장 구조를 분석하면서 단순한 수치 증가뿐만 아니라 공격 방식에 따른 플레이 차이를 제공하고자 했습니다. 이를 위해 참격형, 공전형, 마법형 공격을 구분하고 공통 공격 로직과 개별 공격 방식을 분리했습니다.
+  - 새로운 권능을 추가할 때 기존 전투 시스템의 수정 범위를 줄이기 위해 ScriptableObject 기반 데이터 관리와 공격 유형별 클래스 분리를 적용했습니다.
+  - 이동하는 적이 탈출구에 도달하면 페널티가 발생하는 구조에서, 단순히 가까운 적을 우선 공격하는 방식만으로는 적절한 자동전투가 이루어지지 않았습니다. 반복적인 플레이 테스트를 통해 위험 구역 우선 락온과 타겟 유지 조건을 개선했습니다.
+  - 제한된 개발 기간을 고려하여 동일한 몬스터 스프라이트에 Swizzle, PPU 조절, Animator Override Controller를 적용하는 방식으로 리소스 제작 부담을 줄였습니다.
+  - Codex를 코드 구현 및 검토, 디버깅에 활용하면서 직접 시스템의 설계 방향을 결정하고 구현 결과를 검증·개선했습니다. 제한된 일정 안에서 기획부터 Android 빌드 및 실기기 테스트까지 진행했습니다.
+
+---
+
+### 2. [묵향귀무록 (Unity_C#)](#2-묵향귀무록unity_c) – 텍스트 로그라이크
+
+- **역할**: 1인 개발
+- **개발 상태**: 개발 중
+- **핵심 기능**
+  - 분기형 맵 생성
+  - 자동 턴제 전투와 스킬 연쇄 발동
+  - 스킬 획득 및 강화
+
+- **고민한 점 & 배운 점**
+  - 분기형 맵을 설계하면서 경로를 만드는 부분과 그 결과를 저장해 UI에 표시하는 부분을 나눴습니다.
+  - AI를 코드 초안과 그래픽 제작에 활용했습니다. 코드 초안을 검토하면서 AI와 피드백을 주고받았고, 설계에 맞게 직접 수정한 내용을 프로젝트에 통합했습니다.
+
+---
+
+### 3. [전선지휘 (Unity_C#)](#3-전선지휘unity_c) – 로그라이크 디펜스
 
 - **역할**: 메인 프로그래머 (4인 팀)
 - **핵심 기능**
@@ -94,7 +130,7 @@
 
 ---
 
-### 2. [HnS 핵앤슬래시 (Unity_C#)](#3-hns핵앤슬래시unity_c) – 탑뷰 액션 RPG 프로토타입
+### 4. [HnS 핵앤슬래시 (Unity_C#)](#4-hns-핵앤슬래시unity_c) – 탑뷰 액션 RPG 프로토타입
 
 - **역할**: 팀장 / 클라이언트 개발
 - **핵심 기능**
@@ -114,7 +150,8 @@
 ## 📂 Projects Overview
 
 --------------------------------------------------------
- # 0. 라이클 프로젝트(Unity_C#)
+
+# 0. 라이클 프로젝트(Unity_C#)
 
  <img src="https://github.com/user-attachments/assets/5df6df66-3b8f-4f92-8112-0eb830d0a99f" width="474" height="256"/>
  <img src="https://github.com/user-attachments/assets/7e191eac-81af-43a9-8b77-0e47643dc6e5" width="474" height="256"/>
@@ -137,100 +174,46 @@
 기획과 포트연동, 그래픽 부분을 제외한 개발을 전담하였습니다.
 
 --------------------------------------------------------
- # 1. 전선지휘(Unity_C#)
-![전지](https://github.com/arena5045/Portfolio_Code/assets/64789660/a64d005e-b440-41a3-8897-4bf028d06fb1)
-   
-로그라이크 형식의 디펜스 게임입니다
-<!--|프로젝트 주소|https://github.com/Team24-NewAge/FrontLine|-->
-|프로젝트 명|전선지휘|
-|------|---|
-|소개 영상|https://youtu.be/h9TNRrmcwDk(10분) // https://youtu.be/SHcQa_yFBNI(1분)|
-|팀원|서정우(메인 프로그래머) 외 3명|
-|주요 구현 내용|메인 UI 구현과 상호작용,몬스터와 플레이어 스킬 구현, 전투시스템 개발, 유닛의 강화와 조합|
-<!--|개발 기간|2020.05 ~ 2020.12|-->
 
- - 1.BattleManager | 전투에 활용된 싱글턴 코드입니다
- - 2.PaperManager | 메인 선택 화면에서 활용되는 paper오브젝트를 관리하는 싱글턴 코드입니다
- - 3.MonsterManager | 몬스터 관리에 사용되는 싱글턴 코드입니다
- - 4.CheckingInvenManager | 인벤토리와 조합 강화에 사용되는 싱글턴 코드입니다
- - 5.Damage_Font | 전투 시 데미지에 따라 데미지폰트를 출력해주는 코드입니다
- - 6.Monster | 몬스터 오브젝트에 내장되어있는 코드입니다
- - 7.TodayPaper | 클릭가능한 paper에 사용되는 코드입니다
- - 8.UnitBuy_Popup | 유닛 구매 팝업에 사용되는 코드입니다
- - 9.Unit | 유닛 오브젝트에 내장되어있는 코드입니다
- - 10.Rebuild_Popup | 보강 기능에 사용되는 코드입니다
+# 1. 명계는 공사 중!(Unity_C#)
 
-<details>
-    <summary> 자세히 </summary> 
- 
-<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/a5581bc6-e964-4d12-a769-b24cdeaa0d8d" width="474" height="256"/>
+<!-- 명계는 공사 중! 플레이 GIF 삽입 위치 -->
 
-ㄴ메인 화면 ui 구현
+명계의 문이 고장 나면서 도망치는 망자들을 붙잡아야 하는 신입 사신을 주인공으로 하는 2D 픽셀아트 방치형 액션 RPG입니다.
 
- 
-<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/02bf43dd-ad88-4bd6-8b37-b3bf86cceac0" width="474" height="256"/>
+기존 방치형 게임의 코어 루프를 분석하고, 이를 독자적인 세계관과 전투 방식으로 재해석한 개인 프로젝트입니다.
 
-ㄴ전투 플레이 화면 
+| 항목 | 내용 |
+|---|---|
+| 프로젝트 명 | 명계는 공사 중! |
+| 개발 인원 | 서정우 개인 작품 |
+| 개발 기간 | 약 5일 |
+| 개발 환경 | Unity 6000.4.5f1 / C# |
+| 플랫폼 | Android |
+| 개발 상태 | 프로토타입 완성 및 Android 실기기 테스트 완료 |
+| 개발 방식 | Codex를 활용한 AI 협업 개발 |
+| 주요 구현 내용 | 자동전투, 권능 시스템, 강화·합성·윤회, 자동 저장 |
 
-몬스터는 플레이어가 미리 배치해둔 유닛과 자동으로 전투를 하며
-플레이어는 영웅의 스킬을 조작할 수 있습니다
+**코어 루프**
 
+망자 처치 → 일반 강화 → 스테이지 클리어 → 권능 소환 및 합성 → 윤회 → 영구 강화 → 재도전
 
-<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/f0299113-a878-4807-89ce-b4faadecec30" width="474" height="256"/>
+**대표 코드**
 
-ㄴ이벤트와 보강기능 시연 장면
+1. AutoBattle.cs | 수동 이동 중에는 가장 가까운 적을 조준하고, 자동 이동 시에는 위험 구역의 적을 우선 락온하며 타겟과의 거리를 조절합니다.
+2. WeaponAttack.cs | 권능 공격의 공통 기능을 정의하는 기반 클래스입니다.
+3. SlashAttack.cs | 투사체 기반의 참격형 공격 코드입니다.
+4. OrbitAttack.cs | 플레이어 주변을 회전하는 공전형 공격 코드입니다.
+5. MagicAttack.cs | 목표 지점에 범위 피해를 가하는 마법형 공격 코드입니다.
+6. WeaponController.cs | 권능 장착 상태에 따라 공격 객체를 관리하는 코드입니다.
+7. WeaponInventory.cs | 권능의 소환, 보유, 장착 및 합성을 담당하는 코드입니다.
+8. StageManager.cs | 스테이지 진행 및 전투 상태를 관리하는 코드입니다.
+9. RebirthManager.cs | 윤회 가능 여부와 보상을 계산하고, 윤회 시 스테이지·영혼·일반 강화를 초기화한 뒤 윤회석을 지급합니다.
+10. SaveManager.cs | JSON 기반 자동 저장 및 백업 복원을 담당하는 코드입니다.
 
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-</details>
-
- --------------------------------------------------------
- # 2. RTD랜덤타워디펜스(Unity_C#)
-<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/ce207dd4-c148-49ec-97fd-936bf630093b" width="474" height="256"/>
-<!--|프로젝트 주소|https://github.com/Team-RTD/Project_RTD|-->
-
-|프로젝트 명|RTD랜덤타워디펜스|
-|------|---|
-|소개 영상|https://youtu.be/Hw0U9L20Tqg|
-|팀원|서정우(팀장) 외 3명|
-|주요 구현 내용|메인 화면 ui 상호작용, 타워의 생성 판매 업그레이드,카메라 무브|
-<!--|개발 기간|2023.08 (약 3주)|-->
-
-스타크래프트 유즈맵 랜덤타워디펜스를 모티브로 만든 타워디펜스 게임입니다
-
- - 1.Camera_Controller | 휠, 커서 모서리 위치에 반응하는 카메라 코드입니다
- - 2.ClickSystem | 타워 건설, 조합, 인포창을 띄울때 사용되는 화면을 클릭할 때 사용되는 코드입니다
- - 3.Data_Manager | 게임 내 재화,프로퍼티 변수 , 타이머 등을 관리하는 싱글턴 매니저입니다
- - 4.Tower_Manager | 타워 생성, 업그레이드, 판매에 관여하는 싱글턴 매니저입니다
- - 5.Ui_Manager | 게임 내의 UI를 전반적으로 관리하는 싱글턴 매니저입니다
 --------------------------------------------------------
- # 3. HnS핵앤슬래시(Unity_C#)
- ![핵슬](https://github.com/arena5045/Portfolio_Code/assets/64789660/b86db90b-3702-476b-8d6f-81e1731d0ceb)
- 
-  핵 앤 슬래시 장르를 기반으로 만든 액션 RPG 프로젝트입니다
-  <!--|프로젝트 주소|https://github.com/Team-HnS/Project_HnS|-->
-  
-|프로젝트 명|HnS핵앤슬래시|
-|------|---|
-|소개 영상|https://youtu.be/XHCT59WcP9w|
-|팀원|서정우(팀장) 외 3명|
-|주요 구현 내용|플레이어 이동과 공격,스킬 등을 비롯한 FSM 구현, 유니티 navmeshagent 네비게이션 시스템 |
-<!--|개발 기간|2023.10 (약 3주)|-->
 
-
- - 1.Player | 플레이어 FSM을 관리하는 코드입니다
- - 2.PlayerMovement | 플레이어 이동,NAVMESH를 관리하는 코드입니다 
- - 3.PlayerSound | 플레이어의 발걸음소리, 평타 소리를 출력하는 코드입니다 
- - 4.NomalAttack | 기본공격 애니메이션안에 들어있는 OnState~ 코드들입니다 
- - 5.SkillSet_Library | 스킬의 효과들을 저장해놓는 코드입니다
- - 6.SkillBuildSlot | 스킬을 꼈다 뺐다 하며 원하는 위치에 놓을수있는 스킬 슬롯 UI에 사용된 코드입니다
- - 7.KeyInputManager | 키를 누르면 SkillBuildSlot에있는 스킬데이터를 가져와 해당 데이터에있는 SkillSet_Library를 찾아서 실행시키는 코드입니다.
-
-<img src="https://github.com/user-attachments/assets/3bddc46a-54a5-4e0f-99e4-eaa1524b5558" width="256" height="474"/>
-
-해당 프로젝트는 부트캠프 우수프로젝트로 유튜브 광고에 등재되었습니다
-
- --------------------------------------------------------
-  # 4. 묵향귀무록(Unity_C#)
+# 2. 묵향귀무록(Unity_C#)
  ![GIF 2026-02-21 오전 3-16-33](https://github.com/user-attachments/assets/7477a65d-7c95-4bb0-a9fa-a38673c11d03)
 
  바이브 코딩의 시대, AI의 도움을 받아 진행한 텍스트 로그라이크 프로젝트입니다.
@@ -277,8 +260,86 @@
 
   </details>
  
- --------------------------------------------------------
-  # 5. 마이 스위트 베이커리(Unity_C#)
+
+--------------------------------------------------------
+
+# 3. 전선지휘(Unity_C#)
+![전지](https://github.com/arena5045/Portfolio_Code/assets/64789660/a64d005e-b440-41a3-8897-4bf028d06fb1)
+   
+로그라이크 형식의 디펜스 게임입니다
+<!--|프로젝트 주소|https://github.com/Team24-NewAge/FrontLine|-->
+|프로젝트 명|전선지휘|
+|------|---|
+|소개 영상|https://youtu.be/h9TNRrmcwDk(10분) // https://youtu.be/SHcQa_yFBNI(1분)|
+|팀원|서정우(메인 프로그래머) 외 3명|
+|주요 구현 내용|메인 UI 구현과 상호작용,몬스터와 플레이어 스킬 구현, 전투시스템 개발, 유닛의 강화와 조합|
+<!--|개발 기간|2020.05 ~ 2020.12|-->
+
+ - 1.BattleManager | 전투에 활용된 싱글턴 코드입니다
+ - 2.PaperManager | 메인 선택 화면에서 활용되는 paper오브젝트를 관리하는 싱글턴 코드입니다
+ - 3.MonsterManager | 몬스터 관리에 사용되는 싱글턴 코드입니다
+ - 4.CheckingInvenManager | 인벤토리와 조합 강화에 사용되는 싱글턴 코드입니다
+ - 5.Damage_Font | 전투 시 데미지에 따라 데미지폰트를 출력해주는 코드입니다
+ - 6.Monster | 몬스터 오브젝트에 내장되어있는 코드입니다
+ - 7.TodayPaper | 클릭가능한 paper에 사용되는 코드입니다
+ - 8.UnitBuy_Popup | 유닛 구매 팝업에 사용되는 코드입니다
+ - 9.Unit | 유닛 오브젝트에 내장되어있는 코드입니다
+ - 10.Rebuild_Popup | 보강 기능에 사용되는 코드입니다
+
+<details>
+    <summary> 자세히 </summary> 
+ 
+<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/a5581bc6-e964-4d12-a769-b24cdeaa0d8d" width="474" height="256"/>
+
+ㄴ메인 화면 ui 구현
+
+ 
+<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/02bf43dd-ad88-4bd6-8b37-b3bf86cceac0" width="474" height="256"/>
+
+ㄴ전투 플레이 화면 
+
+몬스터는 플레이어가 미리 배치해둔 유닛과 자동으로 전투를 하며
+플레이어는 영웅의 스킬을 조작할 수 있습니다
+
+
+<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/f0299113-a878-4807-89ce-b4faadecec30" width="474" height="256"/>
+
+ㄴ이벤트와 보강기능 시연 장면
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+</details>
+
+--------------------------------------------------------
+
+# 4. HnS 핵앤슬래시(Unity_C#)
+ ![핵슬](https://github.com/arena5045/Portfolio_Code/assets/64789660/b86db90b-3702-476b-8d6f-81e1731d0ceb)
+ 
+  핵 앤 슬래시 장르를 기반으로 만든 액션 RPG 프로젝트입니다
+  <!--|프로젝트 주소|https://github.com/Team-HnS/Project_HnS|-->
+  
+|프로젝트 명|HnS핵앤슬래시|
+|------|---|
+|소개 영상|https://youtu.be/XHCT59WcP9w|
+|팀원|서정우(팀장) 외 3명|
+|주요 구현 내용|플레이어 이동과 공격,스킬 등을 비롯한 FSM 구현, 유니티 navmeshagent 네비게이션 시스템 |
+<!--|개발 기간|2023.10 (약 3주)|-->
+
+
+ - 1.Player | 플레이어 FSM을 관리하는 코드입니다
+ - 2.PlayerMovement | 플레이어 이동,NAVMESH를 관리하는 코드입니다 
+ - 3.PlayerSound | 플레이어의 발걸음소리, 평타 소리를 출력하는 코드입니다 
+ - 4.NomalAttack | 기본공격 애니메이션안에 들어있는 OnState~ 코드들입니다 
+ - 5.SkillSet_Library | 스킬의 효과들을 저장해놓는 코드입니다
+ - 6.SkillBuildSlot | 스킬을 꼈다 뺐다 하며 원하는 위치에 놓을수있는 스킬 슬롯 UI에 사용된 코드입니다
+ - 7.KeyInputManager | 키를 누르면 SkillBuildSlot에있는 스킬데이터를 가져와 해당 데이터에있는 SkillSet_Library를 찾아서 실행시키는 코드입니다.
+
+<img src="https://github.com/user-attachments/assets/3bddc46a-54a5-4e0f-99e4-eaa1524b5558" width="256" height="474"/>
+
+해당 프로젝트는 부트캠프 우수프로젝트로 유튜브 광고에 등재되었습니다
+
+--------------------------------------------------------
+
+# 5. 마이 스위트 베이커리(Unity_C#)
 <img src="https://github.com/user-attachments/assets/6abeeb58-0523-4509-9973-f28ee8c78ebc">
 <img src="https://github.com/user-attachments/assets/5d40a3ee-9dc9-4f0b-94ea-0c74ca1896d2">
 
@@ -305,9 +366,31 @@
  - 7.JoyStick | 캔버스를 터치해서 이동하는 조이스틱을 구현한 코드입니다
  - 8.Counter | 손님과 계산할수있는 카운터 코드입니다
  - 9.UnLock_Zone | 돈을 사용해 해금할수있는 해금 존 코드입니다
- --------------------------------------------------------
- 
- # 6.  XRVR_MA(Unity_C#)
+
+--------------------------------------------------------
+
+# 6. RTD 랜덤타워디펜스(Unity_C#)
+<img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/ce207dd4-c148-49ec-97fd-936bf630093b" width="474" height="256"/>
+<!--|프로젝트 주소|https://github.com/Team-RTD/Project_RTD|-->
+
+|프로젝트 명|RTD랜덤타워디펜스|
+|------|---|
+|소개 영상|https://youtu.be/Hw0U9L20Tqg|
+|팀원|서정우(팀장) 외 3명|
+|주요 구현 내용|메인 화면 ui 상호작용, 타워의 생성 판매 업그레이드,카메라 무브|
+<!--|개발 기간|2023.08 (약 3주)|-->
+
+스타크래프트 유즈맵 랜덤타워디펜스를 모티브로 만든 타워디펜스 게임입니다
+
+ - 1.Camera_Controller | 휠, 커서 모서리 위치에 반응하는 카메라 코드입니다
+ - 2.ClickSystem | 타워 건설, 조합, 인포창을 띄울때 사용되는 화면을 클릭할 때 사용되는 코드입니다
+ - 3.Data_Manager | 게임 내 재화,프로퍼티 변수 , 타이머 등을 관리하는 싱글턴 매니저입니다
+ - 4.Tower_Manager | 타워 생성, 업그레이드, 판매에 관여하는 싱글턴 매니저입니다
+ - 5.Ui_Manager | 게임 내의 UI를 전반적으로 관리하는 싱글턴 매니저입니다
+
+--------------------------------------------------------
+
+# 7. XRVR_MA(Unity_C#)
  <img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/0850fd56-8725-4ddd-9794-0b9464b57694" width="474" height="256"/>
  
 괴리성 밀리언 아서 vr을 모티브로 만들어본 XR 기반 게임입니다
@@ -327,7 +410,8 @@
  - 4.Monster | 몬스터 데이터와, 데미지 등 처리를 담당하는 코드입니다
 
 --------------------------------------------------------
- # 7. The Zombie(Unity_C#)
+
+# 8. The Zombie(Unity_C#)
   <img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/d59361ec-acf7-41c8-88dc-94cdfb5becd7" width="474" height="256"/>
 
 Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 개인 학습 프로젝트로, Photon 멀티플레이·무기별 발사·유도미사일·채팅 기능을 포함합니다.
@@ -359,7 +443,8 @@ Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 �
  ㄴ채팅 시연 모습입니다
 
 --------------------------------------------------------
- # 8. Tank in White(Unity_C#)
+
+# 9. Tank in White(Unity_C#)
  
  <img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/54304bf4-8451-45aa-9434-a472a0399099" width="474" height="256"/>
 
@@ -381,8 +466,10 @@ Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 �
  - 7.TrackAnim | 탱크 무한궤도 애니메이션 연출에 사용된 코드입니다
  - 8.TurretCtrl |  터렛을 마우스 클릭 지점을 따라 보게하는 코드입니다
  - 9.UIManager |  화면에 UI를 관리하는 싱글턴 코드입니다
+
 --------------------------------------------------------
- # 9. TCGGAME(Unity_C#)
+
+# 10. TCGGAME(Unity_C#)
 
  <img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/80cc9c87-26dc-4bcf-b2e7-9bef91c83780" width="474" height="256"/>
 
@@ -401,7 +488,8 @@ Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 �
  - 2.EnemyAiManager |  상대방 턴에 적의 행동을 간단하게 구현한 AI코드입니다
 
 --------------------------------------------------------
- # 10.Photon Tank(Unity_C#)
+
+# 11. Photon Tank(Unity_C#)
   <img src="https://github.com/arena5045/Portfolio_Code/assets/64789660/d2da3575-5f4b-477c-a31d-f9f50c2ecafe" width="474" height="256"/>
 
   UNITY와 Photon을 사용하여 만든 멀티플레이 테스트 게임입니다
@@ -418,7 +506,8 @@ Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 �
  - 4.TurretCtrl |  포톤뷰를 이용하여 포신을 회전하는 코드입니다
 
 --------------------------------------------------------
- # 11. Prena(app_Java)
+
+# 12. Prena(app_Java)
 
 자바를 이용하여 만든 프라모델 정보 어플리케이션입니다
 
@@ -428,10 +517,11 @@ Unity Programming Essence의 좀비 멀티플레이 예제 코드를 활용한 �
  - 4.Webfragment | 웹 화면을 구현한 코드입니다
 
 --------------------------------------------------------
- # 11. Prena(web_JS)
+
+# 13. Prena(web_JS)
 
 자바스크립트와 HTML을 이용하여 만든 프라모델 정보 사이트입니다
  - 1.index.html | 홈페이지 메인 프레임을 구현한 html코드입니다
  - 2.qna.js | 질의응답에 사용된 자바스크립트 코드입니다 
---------------------------------------------------------
 
+--------------------------------------------------------
