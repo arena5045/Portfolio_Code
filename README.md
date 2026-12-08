@@ -180,7 +180,13 @@
 
 # 1. 명계는 공사 중!(Unity_C#)
 
-<!-- 명계는 공사 중! 플레이 GIF 삽입 위치 -->
+| 스테이지 전투 | 권능 장착·소환 |
+| :---: | :---: |
+| <img src="images/underworld/combat.png" width="260" alt="망자를 조준해 공격하는 스테이지 5-5 전투 화면"> | <img src="images/underworld/powers.png" width="260" alt="장착한 권능 세 개와 보유 목록, 권능 소환 버튼"> |
+
+| 윤회·영구 강화 | 선배 사신과의 대화 |
+| :---: | :---: |
+| <img src="images/underworld/rebirth.png" width="260" alt="획득할 윤회석과 영구 강화 항목을 보여주는 윤회 화면"> | <img src="images/underworld/dialogue.png" width="260" alt="선배 사신이 신입 사신에게 망자들을 잡아 달라고 부탁하는 대화"> |
 
 명계의 문이 고장 나면서 도망치는 망자들을 붙잡아야 하는 신입 사신을 주인공으로 하는 2D 픽셀아트 방치형 액션 RPG입니다.
 
